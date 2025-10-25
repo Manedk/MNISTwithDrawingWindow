@@ -1,0 +1,76 @@
+# MNIST ML Project
+
+Proyecto profesional en C++ para cargar y procesar el dataset MNIST.
+
+## Estructura
+
+mnist_ml/
+├── include/mnist/ # Headers
+├── src/ # Implementación
+├── data/ # Dataset MNIST
+├── build/ # Archivos de compilación
+└── Makefile # Build automation
+
+
+## Compilación
+```bash
+make        # Compilar
+make run    # Compilar y ejecutar
+make clean  # Limpiar
+
+Características
+Carga binaria de datos MNIST
+
+Normalización automática
+
+División train/validation
+
+Visualización de imágenes ASCII
+
+Estructura profesional escalable
+
+
+## 🎯 CÓMO USAR EL PROYECTO
+
+```bash
+# Navegar al proyecto
+cd mnist_ml
+
+# Compilar
+make
+
+# Ejecutar
+make run
+
+# Compilar en modo debug
+make debug
+
+# Ver información del proyecto
+make info
+
+🧠 MNIST Data Loader - Proyecto Profesional
+===========================================
+Cargando 60000 imágenes de 28x28 desde data/train-images-idx3-ubyte
+Cargando 60000 etiquetas desde data/train-labels-idx1-ubyte
+Cargando 10000 imágenes de 28x28 desde data/t10k-images-idx3-ubyte
+Cargando 10000 etiquetas desde data/t10k-labels-idx1-ubyte
+Dividido: 54000 entrenamiento, 6000 validación
+
+=== INFORMACIÓN DEL DATASET ===
+Entrenamiento: 54000 ejemplos
+Prueba: 10000 ejemplos
+Validación: 6000 ejemplos
+Dimensión características: 784
+Distribución de clases: 0:... 1:... ... 9:...
+
+=== EJEMPLOS DEL DATASET ===
+
+Primer ejemplo de entrenamiento:
+Label: 5
+  ██████████
+  ██████████
+  ██████████
+...
+
+✅ Proyecto MNIST cargado exitosamente!
+🎯 Listo para implementar modelos de machine learning
